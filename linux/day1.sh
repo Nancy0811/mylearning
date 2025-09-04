@@ -14,3 +14,4 @@ mv images/logo.png docs/logo_backup.png
 mv scripts/run.sh scripts/start.sh
 rm docs/logo_backup.png
 ls -lR ~/devops/day1
+echo "this is my first shell script"
